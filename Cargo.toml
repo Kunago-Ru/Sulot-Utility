@@ -1,0 +1,13 @@
+[package]
+name = "sulot"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+ureq = { version = "2.10", features = ["json"] }
+serde_json = "1.0"
+
+[profile.release]
+opt-level = "z"
+lto = true
+strip = true
