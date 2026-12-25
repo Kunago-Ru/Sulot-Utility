@@ -7,9 +7,24 @@ Lightweight, instant network runner & installer for Linux written in Rust. Built
 - **Zero-Friction Execution:** Automatically sets executable permissions (`chmod +x`), creates a `.desktop` shortcut for Wayland launchers (`fuzzel`, `rofi`, `wofi`), and launches the app immediately.
 - **Native `.deb` Support:** Automatically installs `.deb` packages via `apt` and cleans up temporary files.
 
-## 🛠️ Build from source
+## 📥 Quick Install (Pre-built Binary)
 
 ```bash
-cargo build --release
-sudo cp target/release/sulot /usr/local/bin/sulot
+sudo curl -fL "https://github.com/Kunago-Ru/Sulot-Utility/releases/download/v1.0.0/sulot" -o /usr/local/bin/sulot && sudo chmod +x /usr/local/bin/sulot
+```
+
+## 🛠️ Build from Source
+
+```bash
+git clone "https://github.com/Kunago-Ru/Sulot-Utility" /tmp/sulot && cd /tmp/sulot && cargo build --release && sudo cp target/release/sulot /usr/local/bin/sulot && rm -rf /tmp/sulot
+```
+
+## 🚀 Usage
+
+```bash
+# Install & run the latest release from a GitHub repository
+sulot <github-repo-url>
+
+# Or download and run any direct AppImage / binary URL
+sulot <direct-file-url>
 ```
