@@ -11,7 +11,7 @@ Lightweight, instant network runner & installer for Linux written in Rust. Built
 
 ```bash
 # Install & run from a GitHub repository
-sulot https://github.com
+sulot https://github.com/anythingidk
 
 # Or run any direct AppImage / binary URL
 sulot https://example.com
