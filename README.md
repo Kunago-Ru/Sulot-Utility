@@ -10,7 +10,7 @@ Lightweight, instant network runner & installer for Linux written in Rust. Built
 ## 📥 Quick Install (Pre-built Binary)
 
 ```bash
-sudo curl -fL "https://github.com/Kunago-Ru/Sulot-Utility/releases/download/v1.0.0/sulot" -o /usr/local/bin/sulot && sudo chmod +x /usr/local/bin/sulot
+sudo curl -fL "https://github.com/Kunago-Ru/Sulot-Utility/releases/download/v1.0.1/sulot_v1.0.0" -o /usr/local/bin/sulot && sudo chmod +x /usr/local/bin/sulot
 ```
 
 ## 🛠️ Build from Source
